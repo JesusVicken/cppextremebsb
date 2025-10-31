@@ -1,10 +1,8 @@
-
-
-
 'use client'
 
 import { Parallax } from 'react-scroll-parallax'
 import { WhatsappLogo } from '@phosphor-icons/react'
+import Image from 'next/image'
 
 export default function Projects() {
     return (
@@ -12,10 +10,10 @@ export default function Projects() {
             className="relative h-screen w-full overflow-hidden"
             data-aos="fade-up"
         >
-            {/* Background em vídeo */}
+            {/* 🎥 Vídeo de fundo com parallax */}
             <Parallax speed={-20} className="absolute inset-0">
                 <video
-                    src="/bg.mp4"
+                    src="/bg2.mp4"
                     autoPlay
                     muted
                     loop
@@ -24,20 +22,21 @@ export default function Projects() {
                 />
             </Parallax>
 
-            {/* Overlay escuro + conteúdo */}
+            {/* 🖤 Overlay e conteúdo */}
             <div
-                className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center z-10 px-4 space-y-8"
+                className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center z-10 px-6 text-center"
                 data-aos="fade-up"
                 data-aos-delay="300"
             >
-                <h2 className="text-white text-2xl md:text-4xl lg:text-5xl font-bold text-center max-w-3xl px-4">
-                    Entre no nosso grupo e fique por dentro da programação de
-                    passeios e experiências do CPP Extreme BSB
+                {/* 🧭 Título */}
+                <h2 className="text-white text-2xl sm:text-3xl md:text-5xl font-semibold tracking-tight leading-tight max-w-3xl drop-shadow-lg font-sans mb-10">
+                    Entre no nosso grupo e fique por dentro da programação de passeios e
+                    experiências do CPP Extreme BSB
                 </h2>
 
-                {/* Botão para entrar no grupo do WhatsApp */}
+                {/* 💬 Botão WhatsApp */}
                 <div
-                    className="mt-2 animate-bounce hover:animate-none transition-all duration-300"
+                    className="mb-10 animate-bounce hover:animate-none transition-all duration-300"
                     data-aos="zoom-in"
                     data-aos-delay="600"
                 >
@@ -51,6 +50,25 @@ export default function Projects() {
                         <WhatsappLogo weight="fill" className="w-7 h-7" />
                         <span>Entrar no grupo</span>
                     </a>
+                </div>
+
+                {/* 💎 Selo Wellhub - CORRIGIDO */}
+                <div
+                    className="flex flex-col items-center justify-center space-y-2"
+                    data-aos="fade-up"
+                    data-aos-delay="900"
+                >
+                    <p className="text-white/90 text-sm md:text-lg font-medium uppercase tracking-wider font-sans mb-2">
+                        Agora aceitamos
+                    </p>
+                    <Image
+                        src="/wellhub-logo.png"
+                        alt="Wellhub Logo"
+                        width={280}
+                        height={90}
+                        className="brightness-125 drop-shadow-md"
+                        priority
+                    />
                 </div>
             </div>
         </section>

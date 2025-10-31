@@ -97,17 +97,31 @@ export function Hero() {
                             </div>
                         </div>
 
-                        {/* Botão WhatsApp */}
-                        <div className="mt-4">
+                        {/* Container do botão WhatsApp e logo Wellhub */}
+                        <div className="mt-4 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                            {/* Botão WhatsApp */}
                             <a
                                 href={`https://wa.me/5561998219177?text=${whatsappMessage}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-green-600 text-white flex items-center justify-center w-fit gap-2 px-4 py-2 rounded-md hover:bg-green-700 transition"
+                                className="bg-green-600 text-white flex items-center justify-center w-fit gap-2 px-4 py-2 rounded-md hover:bg-green-700 transition flex-shrink-0"
                             >
                                 <WhatsappLogo className='w-5 h-5' />
                                 Contato via WhatsApp
                             </a>
+
+                            {/* Logo Wellhub - CORES ORIGINAIS */}
+                            <div className="flex items-center gap-2 bg-white rounded-md px-3 py-2 shadow-md">
+                                <p className="text-xs text-gray-600 whitespace-nowrap">Aceitamos</p>
+                                <div className="relative w-20 h-6">
+                                    <Image
+                                        src="/wellhub-logo.png"
+                                        alt="Wellhub"
+                                        fill
+                                        className="object-contain"
+                                    />
+                                </div>
+                            </div>
                         </div>
                     </div>
 
